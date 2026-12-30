@@ -23,3 +23,4 @@ korvena-edge run --device kits/library/desk-rover/device.json
 - [getkorvena.com](https://getkorvena.com): describe a machine in plain words, simulate it in 3D, fine-tune on your manuals, manage a fleet
 - [DIY kits](https://getkorvena.com/marketplace) and the [community gallery](https://getkorvena.com/marketplace)
 - [Security reports](https://getkorvena.com/security)
+- [LinkedIn](https://www.linkedin.com/company/getkorvena)
